@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="এগোই-এর অঙ্কের পালায় গল্পের ভেতর দিয়ে সমান ভাগ শিখি।">
+  <meta name="theme-color" content="#f7f5fc">
+  <title>পিঠার মেলায় · এগোই</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="story.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">এ</span>
+        <span lang="en">egoi<span class="brand-dot">.</span></span>
+      </div>
+      <span class="header-label">অঙ্কের পালা</span>
+      <button class="text-button restart" id="restart" type="button" hidden>↻ <span>আবার শুরু</span></button>
+    </div>
+  </header>
+
+  <main class="shell">
+    <div class="lesson-heading">
+      <span class="eyebrow">শ্রেণি ২–৩ <span aria-hidden="true">·</span> গণিত</span>
+      <h1 id="lesson-title">পিঠার মেলায়</h1>
+      <p id="lesson-subtitle">গল্পের ভেতর দিয়ে শিখি সমান ভাগ।</p>
+    </div>
+
+    <ol class="steps" aria-label="গল্পের ধাপ">
+      <li aria-current="step"><span aria-hidden="true">১</span>চরিত্র</li>
+      <li><span aria-hidden="true">২</span>সমান ভাগ</li>
+      <li><span aria-hidden="true">৩</span>নতুন প্রশ্ন</li>
+      <li><span aria-hidden="true">৪</span>ফলাফল</li>
+    </ol>
+
+    <div class="lesson-layout">
+      <div class="scene" aria-label="গল্পের চিত্র">
+        <figure id="cover-scene" class="cover-scene">
+          <img src="assets/pitha-fair.jpg" alt="পিঠার দোকানে দুই বন্ধু ও একজন দোকানি" width="1250" height="833">
+          <figcaption>AI-নির্মিত গল্পের ছবি</figcaption>
+        </figure>
+
+        <div id="practice-scene" class="practice-scene" hidden>
+          <p id="scene-caption" class="scene-caption"></p>
+          <div id="groups" class="groups"></div>
+        </div>
+
+        <div id="finish-scene" class="finish-scene" hidden>
+          <span class="finish-icon" aria-hidden="true">✓</span>
+          <p>গল্প শেষ</p>
+          <strong>দুই দলেই একই সংখ্যা থাকলে ভাগ সমান হয়।</strong>
+        </div>
+      </div>
+
+      <div class="lesson-panel">
+        <section id="start-screen" aria-labelledby="start-title">
+          <h2 id="start-title" tabindex="-1">কার সঙ্গে মেলায় যাবে?</h2>
+          <p class="story-copy" id="intro-copy"></p>
+          <form id="character-form" autocomplete="off">
+            <fieldset>
+              <legend class="sr-only">একটি চরিত্র বেছে নাও</legend>
+              <div id="character-options" class="character-options"></div>
+            </fieldset>
+            <button class="primary-button" id="start-button" type="submit" disabled>গল্প শুরু করি</button>
+          </form>
+        </section>
+
+        <section id="question-screen" aria-labelledby="question-title" hidden>
+          <h2 id="question-title" tabindex="-1"></h2>
+          <p id="story-copy" class="story-copy"></p>
+          <form id="answer-form" autocomplete="off">
+            <fieldset>
+              <legend id="question-text"></legend>
+              <div id="answer-options" class="answer-options"></div>
+            </fieldset>
+            <div class="button-row">
+              <button class="primary-button" id="check-answer" type="submit" disabled>উত্তর দেখি</button>
+              <button class="text-button hint-button" id="hint-button" type="button">ইঙ্গিত চাই</button>
+            </div>
+          </form>
+          <p id="feedback" class="feedback" role="status"></p>
+          <button class="primary-button" id="continue-button" type="button" hidden></button>
+        </section>
+
+        <section id="result-screen" aria-labelledby="result-title" hidden>
+          <h2 id="result-title" tabindex="-1">কেমন হলো?</h2>
+          <p id="wrap-up-copy" class="story-copy"></p>
+          <dl id="results" class="results"></dl>
+          <button class="primary-button" id="play-again" type="button">আবার খেলি</button>
+        </section>
+
+        <noscript><p>গল্পটি খেলতে ব্রাউজারে JavaScript চালু করো।</p></noscript>
+      </div>
+    </div>
+
+    <footer class="page-footer">
+      <span>Aethermind-এর জন্য ক্লিকযোগ্য নমুনা</span>
+      <a href="https://doi.org/10.1145/3613904.3642647" lang="en">Inspired by Mathemyths</a>
+    </footer>
+  </main>
+</body>
+</html>
